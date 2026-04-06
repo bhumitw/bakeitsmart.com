@@ -1,14 +1,14 @@
 export const WhoIsThisFor = () => {
   const audiences = [
-    { icon: "👩‍🍳", label: "Home Baker" },
-    { icon: "☕", label: "Cafe Owner" },
-    { icon: "👩", label: "Busy Mom" },
-    { icon: "🎓", label: "Student" },
-    { icon: "🚀", label: "Startup" },
-    { icon: "💼", label: "Working Professional" },
-    { icon: "🥖", label: "Food Entrepreneur" },
-    { icon: "🌍", label: "Move Abroad" },
-    { icon: "💍", label: "Bride-to-be" },
+    "Home Baker",
+    "Cafe Owner",
+    "Busy Mom",
+    "Student",
+    "Startup",
+    "Working Professional",
+    "Food Entrepreneur",
+    "Move Abroad",
+    "Bride-to-be",
   ];
 
   return (
@@ -29,19 +29,19 @@ export const WhoIsThisFor = () => {
         </div>
 
         {/* Audience grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-3">
+        <div className="flex flex-wrap gap-2">
           {audiences.map((a) => (
             <div
-              key={a.label}
-              className="flex flex-col items-center gap-2 bg-background rounded-xl p-4 border border-[hsl(var(--border))] hover-lift cursor-default"
+              key={a}
+              className="bg-background rounded-lg px-4 py-2.5 border border-[hsl(var(--border))] hover:border-terracotta hover:bg-[hsl(var(--terracotta-pale))] transition-colors duration-200 cursor-default"
             >
-              <span className="text-2xl">{a.icon}</span>
-              <span className="font-sans-clean text-xs font-medium text-center text-espresso leading-tight">
-                {a.label}
+              <span className="font-sans-clean text-sm font-medium text-[hsl(var(--espresso-light))]">
+                {a}
               </span>
             </div>
           ))}
         </div>
+
       </div>
     </section>
   );
