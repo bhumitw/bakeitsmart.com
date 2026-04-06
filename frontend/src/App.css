@@ -1,0 +1,24 @@
+/* App-level overrides */
+
+/* Ensure font smoothing globally */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove default outline and use ring for focus states */
+:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: 2px;
+}
+
+/* Image rendering */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Smooth scroll anchor offset for fixed navbar */
+:target {
+  scroll-margin-top: 100px;
+}
