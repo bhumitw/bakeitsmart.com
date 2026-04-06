@@ -18,7 +18,7 @@ export const Mentor = () => {
           <div className="relative">
             <div className="relative overflow-hidden rounded-2xl shadow-lg aspect-[3/4] max-h-[560px] hover-img">
               <img
-                src="https://images.unsplash.com/photo-1731576089290-e6230a18dcb4?crop=entropy&cs=srgb&fm=jpg&ixlib=rb-4.1.0&q=85&w=900"
+                src="https://customer-assets.emergentagent.com/job_bakesmart-course/artifacts/q57iyjfa_best-online-baling-classes-mentor-1-1-768x1052.png"
                 alt="Morisha Alimchandani — BakeItSmart Mentor"
                 className="img-cover"
                 loading="lazy"
